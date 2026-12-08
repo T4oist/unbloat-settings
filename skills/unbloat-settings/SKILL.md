@@ -49,7 +49,7 @@ State:
 
 ### Step 2: Run the 4-Step Triage Funnel
 
-Evaluate every product/preference setting in strict order (skip exempt Account/Security/Billing/Team items):
+Check Step 4 reference triggers first whenever AI features or borderline controls are present. Evaluate every product/preference setting in strict order (skip exempt Account/Security/Billing/Team items):
 
 | Order | Action | Criterion | Destination |
 | --- | --- | --- | --- |
@@ -85,27 +85,27 @@ Read only the reference files relevant to the current task (do not skip them whe
 #### Audit Mode Output
 Deliver in this exact order:
 1. **Out-of-the-Box Baseline** (from Step 1)
-2. **Core Diagnosis** (root causes observed, citing specific bloat/nesting/polarity issues)
+2. **Core Diagnosis** (root causes observed, citing specific bloat/nesting/polarity issues—or confirm the page is already healthy)
 3. **Skipped Exempt Modules** (list Account/Security/Billing/Team modules left untouched, if present)
 4. **Blind Spots & Follow-Up Questions** (mandatory when reviewing screenshots or incomplete PRDs)
 5. **Item-by-Item Triage Table** (`Item | Action (Delete/Move/Merge/Advanced/Keep) | Reason & Target`)
 6. **Restrained Additions** (critical gaps only, or `None`)
-7. **Proposed Navigation Skeleton** (flat ≤2-level structure matching target viewport(s), search placement, and dedicated `Advanced` entry if needed)
+7. **Proposed Navigation Skeleton** (flat ≤2-level structure matching target viewport(s), search placement, and dedicated `Advanced` entry if needed—or keep existing layout unchanged when already healthy)
 
 #### Refactor / Build Mode Output
 1. **Confirmation Plan** (present and wait unless user explicitly waived confirmation):
-   - Include Steps 1–3 summary + Proposed Navigation Skeleton.
+   - Include Steps 1–3 summary, **Blind Spots & Open Questions** (if working from screenshots or an incomplete PRD), and Proposed Navigation Skeleton.
    - Split all code edits into two selectable groups:
      - **Group A — Settings-Layer Changes:** Pruned/merged controls, navigation flattening, dedicated `Advanced` entry, search, smart defaults, positive-polarity labels.
      - **Group B — Cross-Module Changes:** In-context controls moved into main business screens/menus, automatic runtime detection replacing deleted bug-patch switches, diagnostic tools moved to Help/Tools.
-   - Include **Config Compatibility & Migration Notes:** How removed/merged keys fall back safely or migrate without breaking existing persisted user settings.
-2. **End-to-End Implementation:** Using the project's existing framework, component library, and visual style, implement every confirmed Group A and Group B item completely. Do not leave stubbed moves or unimplemented auto-defaults.
+   - Include **Config Compatibility & Migration Notes** *(if refactoring existing code; N/A for greenfield builds)*: How removed/merged keys fall back safely or migrate without breaking persisted user settings.
+2. **End-to-End Implementation:** Using the project's existing framework, component library, i18n locale files, and visual style, implement every confirmed Group A and Group B item completely. Keep translation keys in sync and do not leave stubbed moves or unimplemented auto-defaults.
 3. **Anti-Goal Self-Check (Mandatory before finishing):** Verify and report pass/fail on all five:
    - [ ] Real decision count and cognitive load actually decreased (no cosmetic accordion/tab reshuffling)
    - [ ] Ordinary users can use the app comfortably out of the box with 0–2 tweaks
    - [ ] `Advanced / Custom` holds only vetted power-user items and is discoverable via search
    - [ ] Exempt Account/Security/Billing/Team modules were untouched
-   - [ ] Approved cross-module moves and legacy config compatibility are implemented end-to-end
+   - [ ] Approved cross-module moves and legacy config compatibility *(if applicable)* are implemented end-to-end
 
 ## Common Rationalizations
 

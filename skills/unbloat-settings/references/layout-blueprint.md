@@ -11,7 +11,7 @@ Match layout complexity to actual setting count (count **product/preference sett
 | Product Setting Count | Required Layout | What to Avoid |
 | --- | --- | --- |
 | **Small (< ~10 settings)** | **Single flat page** with 2–3 cleanly titled group cards. | Do **not** add a left sidebar, search bar, or empty `Advanced` section just to look "enterprise". |
-| **Standard (10–40 settings)** | **Single-level navigation** (5–8 top-level product categories max) + flat grouped cards per category. | Do **not** mirror every internal code module into 12–20 tiny sidebar items. |
+| **Standard (10–40 settings)** | **Single-level navigation** (up to 5–8 top-level product categories) + flat grouped cards per category. | Do **not** mirror every internal code module into 12–20 tiny sidebar items. |
 | **Power-Rich (with vetted power-user knobs)** | Standard 5–8 categories + **1 visually separated `Advanced / Custom` entry** at the end + **Global Live Search**. | Never add a third navigation tier or scatter advanced knobs across random tabs. |
 
 ---
@@ -29,6 +29,7 @@ Every product setting must be reachable in **at most 2 structural levels** regar
 - **Permitted exception:** Editing a single complex sub-entity (e.g., rebinding one shortcut or configuring one external integration) may expand inline or open a **single-layer modal/drawer** with 1-click return.
 
 ### Mobile App / Narrow Responsive Web (`< 768px`)
+*(Small apps with <10 product settings stay single-page flat on mobile too—no unnecessary drill-down.)*
 - **Level 1 (Settings Index):** Grouped inset list of categories with icon, title, optional 2–3 word current-state preview (e.g., `System · Auto`), and chevron.
 - **Level 2 (Category Detail):** Single-level push detail view (iOS Settings pattern) with back button returning directly to Level 1 in 1 tap.
 - **Forbidden:**
@@ -79,7 +80,7 @@ Search is what makes isolating power-user controls into `Advanced / Custom` pain
 
 ## 6. Exempt Account & Organization Modules
 
-When auditing or restructuring a website `/settings` area that contains **Account Profile, Password/2FA Security, Billing/Invoices, or Team Members/RBAC**:
+When auditing or restructuring a website `/settings` area that contains **Account Profile, Password/2FA Security, Billing/Invoices (subscription plans and invoices—distinct from product-level BYOK/AI usage caps), or Team Members/RBAC**:
 - **Do not** audit, prune, flatten, or redesign those routes.
 - **Do not** count them against the 5–8 product category cap.
 - Leave their existing list-to-detail flows intact (e.g., `/settings/team/:id`).

@@ -66,13 +66,13 @@ Only items surviving Tests 1–3 reach this decision:
 | `Fix Linux Lyrics Animation Freeze` | `Delete` | Auto-detect Linux/driver environment in renderer; never expose to users. |
 | `Experimental Animation FPS Limit` | `Delete` (or fold into preset) | Unstable disclaimers erode trust; tie frame pacing to Visual Performance preset. |
 | `Performance Benchmark` | `Move` | Relocate to `Help -> Diagnostics` (or retire once Auto performance scaling works). |
-| `Enable Player Native Blur Background` | `Move` & `Merge` | Belongs in `Appearance` as one mutually exclusive `Player Background` option (`Dynamic / Static / Native Blur`), eliminating conflict with Static Mode. |
-| `Static Mode` + `Disable Home Animated Background` + `Reduce Motion` sub-tab | `Merge` | Eliminate secondary tab; unify into `Visual Performance` preset (`Auto / High Quality / Battery Saver`) + one positive-polarity `Reduce Motion` toggle (defaults to OS setting). |
+| `Enable Player Native Blur Background` | `Move` & `Merge` | Belongs in `Appearance & Performance` as one mutually exclusive `Player Background` option (`Dynamic / Static / Native Blur`), eliminating conflict with Static Mode. |
+| `Static Mode` + `Disable Home Animated Background` + `Reduce Motion` sub-tab | `Merge` | Eliminate secondary tab; unify into `Visual Performance` preset (`Auto / High Quality / Battery Saver`) + one 3-state `Reduce Motion` selector (`System / On / Off`, defaults to OS setting). |
 | `Lyrics Canvas Resolution` + `Anti-Aliasing` | `Advanced` | Auto-managed by `Visual Performance`; expose only `Canvas Rendering Override` inside dedicated, searchable `Advanced / Custom` for power users (drop unusable `0.5x`). |
 
 ### After: Clean Result
 - **Secondary tabs eliminated.**
-- **Main `Appearance & Performance` section:** Only 2 obvious controls (`Visual Performance: Auto / High Quality / Battery Saver`, `Reduce Motion: System / On / Off`) plus `Player Background` in Appearance.
+- **Main `Appearance & Performance` section:** Only 3 obvious controls (`Player Background: Dynamic / Static / Native Blur`, `Visual Performance: Auto / High Quality / Battery Saver`, and `Reduce Motion: System / On / Off`).
 - **Ordinary user experience:** Works smoothly on Day 1 with `Auto` and OS-matched motion—0 tweaks needed.
 - **Power users:** Search *"resolution"* or *"anti-aliasing"* to jump straight to `Advanced / Custom -> Rendering`.
 

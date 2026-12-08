@@ -12,7 +12,7 @@
 
 ## Global Constraints
 
-- **Workspace-only delivery:** Write ALL files strictly inside `e:\Workspace\esay setting\`; never write to local global skill directories (`~/.gemini/config/skills/`, `~/.claude/skills/`, `~/.agents/skills/`).
+- **Workspace-only delivery:** Write ALL files strictly inside the repository root; never write to local global skill directories (`~/.gemini/config/skills/`, `~/.claude/skills/`, `~/.agents/skills/`).
 - **Open-source portability:** Zero hardcoded local machine paths anywhere in `skills/`, `README.md`, or `README.zh-CN.md`.
 - **Canonical naming:** Skill directory is `skills/unbloat-settings/`; YAML frontmatter `name` is exactly `unbloat-settings`.
 - **Discovery discipline:** YAML frontmatter `description` starts with `Use when...`, is third-person, stays under 500 characters, describes ONLY triggering conditions/symptoms, and NEVER summarizes the skill's workflow.
@@ -34,7 +34,7 @@
 ## File Structure
 
 ```text
-e:\Workspace\esay setting\
+unbloat-settings/
 ├── .gitignore                                       # Ignores OS/editor junk
 ├── README.md                                        # English GitHub README (links to README.zh-CN.md)
 ├── README.zh-CN.md                                  # Simplified Chinese README (links to README.md)
@@ -63,7 +63,7 @@ e:\Workspace\esay setting\
 
 - [ ] **Step 1: Initialize Git repository and create `.gitignore`**
 
-Initialize git in `e:\Workspace\esay setting` (if `.git` does not exist) and create `.gitignore` ignoring `.DS_Store`, `Thumbs.db`, `.vscode/`, `.idea/`, and `*.tmp`.
+Initialize git in the repository root (if `.git` does not exist) and create `.gitignore` ignoring `.DS_Store`, `Thumbs.db`, `.vscode/`, `.idea/`, and `*.tmp`.
 
 - [ ] **Step 2: Commit the design spec, plan, and `.gitignore`**
 

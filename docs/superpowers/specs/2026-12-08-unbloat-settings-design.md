@@ -50,7 +50,7 @@
 
 ## 3. 约束条件（Constraints）
 
-- **交付边界**：所有产物仅写入当前工作区 `e:\Workspace\esay setting\`，**不写入**本机全局 skills 目录或工作区外路径，保持干净可推送至 GitHub。
+- **交付边界**：所有产物仅写入当前仓库根目录，**不写入**本机全局 skills 目录或工作区外路径，保持干净可推送至 GitHub。
 - **跨平台与跨技术栈**：纯 Markdown 规范与参考库，无外部脚本依赖，适用于 Web 网站（宽屏与窄屏响应式）、Electron/Tauri 桌面端及移动端应用。
 - **语言与国际化策略**：
   - `SKILL.md` 与 `references/*.md` 采用**简洁清晰的英文**编写，便于全球开发者阅读、提 PR 并保持高指令遵循度与低 Token 占用。
@@ -81,10 +81,10 @@
 
 ### 5.1 仓库与技能目录结构
 
-全部产物位于工作区 `e:\Workspace\esay setting\`（面向 GitHub 开源分发，同时兼容 `npx skills add <owner>/<repo>` 与手动目录安装）：
+全部产物位于仓库根目录（面向 GitHub 开源分发，同时兼容 `npx skills add <owner>/<repo>` 与手动目录安装）：
 
 ```text
-e:\Workspace\esay setting\
+unbloat-settings/
 ├── README.md                              # 英文主 README（顶部链接中文版）
 ├── README.zh-CN.md                        # 简体中文 README（顶部链接英文版）
 ├── docs/superpowers/specs/                # 本设计文档
